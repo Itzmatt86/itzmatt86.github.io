@@ -11,12 +11,14 @@ var init = function (window) {
     window.opspark.game = {};
     var game = window.opspark.game;
 
-    ///////////////////
+       ///////////////////
     // PROGRAM SETUP //
     ///////////////////
 
+
     // TODO 1 : Declare and initialize our variables
     var circles = [];
+
 
     // TODO 2 : Create a function that draws a circle
     function drawCircle() {
@@ -26,21 +28,25 @@ var init = function (window) {
       circles.push(circle);
     }
 
+
     // TODO 3 : Call the drawCircle() function
+
 
     // TODO 7 : Use a loop to create multiple circles
     for (var i = 0; i < 200; i++) {
       drawCircle();
     }
 
+
     ///////////////////
     // PROGRAM LOGIC //
     ///////////////////
 
-    /* 
+
+    /*
         This Function is called 60 times/second, producing 60 frames/second.
         In each frame, for every circle, it should redraw that circle
-        and check to see if it has drifted off the screen.         
+        and check to see if it has drifted off the screen.        
         */
     function update() {
       // TODO 4 : Update the position of each circle using physikz.updatePosition()
@@ -52,8 +58,9 @@ var init = function (window) {
       }
     }
 
-    /* 
-        This Function should check the position of a circle that is passed to the 
+
+    /*
+        This Function should check the position of a circle that is passed to the
         Function. If that circle drifts off the screen, this Function should move
         it to the opposite side of the screen.
         */
@@ -62,6 +69,7 @@ var init = function (window) {
       if (circle.x > canvas.width) {
         circle.x = 0;
       }
+
 
       // TODO 6 : YOUR CODE STARTS HERE //////////////////////
       if (circle.x > canvas.width) {
@@ -77,8 +85,10 @@ var init = function (window) {
         circle.y = canvas.height;
       }
 
+
       // YOUR TODO 6 CODE ENDS HERE //////////////////////////
     };
+
 
     /////////////////////////////////////////////////////////////
     // --- NO CODE BELOW HERE  --- DO NOT REMOVE THIS CODE --- //
